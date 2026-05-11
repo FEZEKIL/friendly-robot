@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+
+# Generated pipeline outputs
+outputs/
+ctr_scatter_plot.png
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
